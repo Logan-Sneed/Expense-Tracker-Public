@@ -84,8 +84,8 @@
     },
     {
       "path": "docs/CHANGES.md",
-      "bytes": 8115,
-      "sha256": "53e340f075a22e7bfd5376c458f705ed17598dd8ba40225b22af2b78c765845c"
+      "bytes": 8469,
+      "sha256": "5fa1ec2390a6e0a124f1d529a05303d535ace3c85a251619ae4f8cf557ac0187"
     },
     {
       "path": "docs/GUIDE.md",
@@ -94,8 +94,8 @@
     },
     {
       "path": "docs/LIMITATIONS.md",
-      "bytes": 2445,
-      "sha256": "34919d0e46c43b2782289e71d50a416cc5166aff26b436ddca9b9acef7343a02"
+      "bytes": 2662,
+      "sha256": "ab0ae3c3e0d4a74e039a0f100a71d482f585a480ee88286144e7458368f3d89a"
     },
     {
       "path": "docs/REQUIREMENTS.md",
@@ -129,8 +129,8 @@
     },
     {
       "path": "docs/qa/public-test-results.json",
-      "bytes": 4755,
-      "sha256": "1a837a1ba77feb1e72b379529753d64ba9c383d15171f6f2637b28c0bd8294e7"
+      "bytes": 5414,
+      "sha256": "d841ae74bc9633a0aac16a06560c31b8861e6b520dc525f4638243fd20b58ccb"
     },
     {
       "path": "docs/qa/source-changes.json",

@@ -9,8 +9,8 @@
 | CSV | All records exported regardless of filters. Formula-like prefixes are mitigated with apostrophes, which importers may show; re-saving spreadsheets can strip protection. No restore/import feature. |
 | Calendar | Date-only local-calendar values, future dates allowed. Current-month overview refreshes on render, without a scheduled midnight/month timer. Demo initialized early in a month can include later dates in that month. |
 | Accessibility | Local axe, keyboard, focus, contrast and responsive checks are evidence of tested behavior, not full WCAG certification. Human screen-reader and physical-device testing remain advisable. |
-| Platforms | Actual browser execution used Chrome on Windows at three widths. Firefox, WebKit, real mobile devices and Linux-hosted CI were not executed. |
+| Platforms | Recorded local RC2 browser execution used Chrome on Windows at three widths. Hosted Linux Chromium verification is recorded separately in the public test summary and GitHub Actions. Firefox, WebKit and physical mobile devices remain unexecuted. |
 | Supply chain/security | Point-in-time npm advisory and limited pattern/source review. No exhaustive dependency license audit, penetration test, binary malware scan or deployment review. |
-| Hosted CI | Workflow is prepared locally but has not executed on GitHub. |
+| Hosted CI | The first public-release workflow passed on GitHub; its exact commit/run are recorded in the public test summary. Inspect GitHub Actions for the result at each later commit. |
 
 The final test report identifies any known remaining failing cases. Open administrative release decisions are separate from implemented local functionality. No unrelated enterprise features are proposed as prerequisites for this portfolio scope.

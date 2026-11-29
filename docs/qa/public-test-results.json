@@ -136,5 +136,17 @@
     "hosted_workflow": "https://github.com/Logan-Sneed/Expense-Tracker-Public/actions/workflows/verify.yml",
     "base_release": "1.0.0-rc.2",
     "application_behavior_or_dependency_changes": false
+  },
+  "first_hosted_verification": {
+    "repository": "Logan-Sneed/Expense-Tracker-Public",
+    "commit": "3f510696095c447b2e3627c6eb2a7e4146635629",
+    "run_url": "https://github.com/Logan-Sneed/Expense-Tracker-Public/actions/runs/46218117431",
+    "conclusion": "success",
+    "environment": "GitHub-hosted ubuntu-latest, Node.js 24, Playwright Chromium",
+    "unit_passed": 37,
+    "browser_passed": 40,
+    "lint_typecheck_build": "PASS",
+    "npm_audit_known_vulnerabilities": 0,
+    "scope_note": "Observed successful first public-release run. Later commit outcomes are reported by GitHub Actions, not inferred from this historical run."
   }
 }
