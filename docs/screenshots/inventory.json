@@ -1,0 +1,172 @@
+[
+  {
+    "id": "SHOT-01",
+    "file": "docs/screenshots/01-dashboard-desktop.png",
+    "feature": "Populated dashboard",
+    "applicationState": "Overview and category spending for 30 fictional current/previous-month records.",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "imagePixels": {
+      "width": 1440,
+      "height": 1000
+    },
+    "fictionalData": true,
+    "demoReferenceDate": "2026-11-28",
+    "capturedAt": "2026-11-29T00:04:42.803Z"
+  },
+  {
+    "id": "SHOT-02",
+    "file": "docs/screenshots/02-add-expense.png",
+    "feature": "Expense entry",
+    "applicationState": "Add form filled with a fictional example; it is not submitted.",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "imagePixels": {
+      "width": 1440,
+      "height": 1000
+    },
+    "fictionalData": true,
+    "demoReferenceDate": "2026-11-28",
+    "capturedAt": "2026-11-29T00:04:43.302Z"
+  },
+  {
+    "id": "SHOT-03",
+    "file": "docs/screenshots/03-edit-expense.png",
+    "feature": "Expense editing",
+    "applicationState": "Existing fictional expense initializes all fields; edit is cancelled after capture.",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "imagePixels": {
+      "width": 1440,
+      "height": 1000
+    },
+    "fictionalData": true,
+    "demoReferenceDate": "2026-11-28",
+    "capturedAt": "2026-11-29T00:04:43.567Z"
+  },
+  {
+    "id": "SHOT-04",
+    "file": "docs/screenshots/04-expense-list.png",
+    "feature": "Expense list",
+    "applicationState": "Transaction list, search and inclusive date/category filter controls.",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "imagePixels": {
+      "width": 1440,
+      "height": 1000
+    },
+    "fictionalData": true,
+    "demoReferenceDate": "2026-11-28",
+    "capturedAt": "2026-11-29T00:04:43.829Z"
+  },
+  {
+    "id": "SHOT-05",
+    "file": "docs/screenshots/05-category-spending.png",
+    "feature": "Category visualization",
+    "applicationState": "Labelled numeric amounts and proportions across six categories.",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "imagePixels": {
+      "width": 1440,
+      "height": 1000
+    },
+    "fictionalData": true,
+    "demoReferenceDate": "2026-11-28",
+    "capturedAt": "2026-11-29T00:04:43.998Z"
+  },
+  {
+    "id": "SHOT-06",
+    "file": "docs/screenshots/06-search-filtered-results.png",
+    "feature": "Combined filters",
+    "applicationState": "Description groceries + Food + current month yields the matching fictional record.",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "imagePixels": {
+      "width": 1440,
+      "height": 1000
+    },
+    "fictionalData": true,
+    "demoReferenceDate": "2026-11-28",
+    "capturedAt": "2026-11-29T00:04:44.393Z"
+  },
+  {
+    "id": "SHOT-07",
+    "file": "docs/screenshots/07-csv-export-workflow.png",
+    "feature": "CSV download",
+    "applicationState": "Actual CSV download completed; app confirmation states all 30 records are exported.",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "imagePixels": {
+      "width": 1440,
+      "height": 1000
+    },
+    "fictionalData": true,
+    "demoReferenceDate": "2026-11-28",
+    "capturedAt": "2026-11-29T00:04:45.196Z"
+  },
+  {
+    "id": "SHOT-08",
+    "file": "docs/screenshots/08-dashboard-mobile.png",
+    "feature": "Mobile dashboard",
+    "applicationState": "The populated dashboard rendered at a 375 × 812 CSS-pixel viewport.",
+    "viewport": {
+      "width": 375,
+      "height": 812
+    },
+    "imagePixels": {
+      "width": 375,
+      "height": 812
+    },
+    "fictionalData": true,
+    "demoReferenceDate": "2026-11-28",
+    "capturedAt": "2026-11-29T00:04:45.740Z"
+  },
+  {
+    "id": "SHOT-09",
+    "file": "docs/screenshots/09-validation-feedback.png",
+    "feature": "Validation feedback",
+    "applicationState": "Missing description and negative amount show field-associated errors; no record is saved.",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "imagePixels": {
+      "width": 1440,
+      "height": 1000
+    },
+    "fictionalData": true,
+    "demoReferenceDate": "2026-11-28",
+    "capturedAt": "2026-11-29T00:04:46.191Z"
+  },
+  {
+    "id": "SHOT-10",
+    "file": "docs/screenshots/10-empty-state.png",
+    "feature": "First-use empty state",
+    "applicationState": "A separate clean browser context shows zero totals and optional non-destructive fictional demo initialization.",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "imagePixels": {
+      "width": 1440,
+      "height": 1000
+    },
+    "fictionalData": true,
+    "demoReferenceDate": "2026-11-28",
+    "capturedAt": "2026-11-29T00:04:47.026Z"
+  }
+]

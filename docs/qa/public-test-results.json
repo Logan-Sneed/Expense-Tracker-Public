@@ -1,0 +1,140 @@
+{
+  "candidate_version": "1.0.0-rc.2",
+  "execution_date_local": "2026-11-28",
+  "timezone": "America/Guatemala",
+  "provenance": {
+    "original_repository": "https://github.com/Logan-Sneed/expense-tracker",
+    "original_commit": "e2eddcc49bace3d9540b3167379fa2fc0878f7a6",
+    "base_release": "1.0.0-rc.1",
+    "base_archive_sha256": "c173c21e0b58cf6ba4b57029d470368fb54b9c9b03e362f051a403903ca1d310",
+    "application_and_test_logic_changed": false
+  },
+  "independent_rc1_audit": {
+    "verdict": "READY AFTER MINOR REMEDIATION",
+    "score_out_of_100": 90,
+    "source_report_sha256": "f76d3f4c241a7685c7946480644a932a939719dd2fb755ad5600971b129df470",
+    "unit": {
+      "passed": 37,
+      "failed": 0
+    },
+    "supplied_browser": {
+      "passed": 40,
+      "failed": 0
+    },
+    "additional_browser": {
+      "passed": 10,
+      "failed": 0
+    },
+    "targeted_money_groups": {
+      "passed": 4,
+      "generated_values": 1500,
+      "exact_accepted_values": 1320,
+      "supported_range_rejections": 180
+    },
+    "independent_csv": {
+      "status": "PASS",
+      "records": 7,
+      "parser": "Python standard-library csv.reader"
+    },
+    "screenshots": {
+      "pixel_identical": 10
+    },
+    "application_defects_remaining": "None confirmed within audited scope"
+  },
+  "rc2_focused_verification": {
+    "environment": {
+      "os": "Windows",
+      "node": "v24.18.0",
+      "npm": "11.16.0",
+      "chrome": "158.0.8127.37",
+      "playwright": "1.65.1"
+    },
+    "commands": [
+      {
+        "command": "npm ci --no-fund",
+        "exit_code": 0,
+        "status": "PASS"
+      },
+      {
+        "command": "npm run lint",
+        "exit_code": 0,
+        "status": "PASS"
+      },
+      {
+        "command": "npm run typecheck",
+        "exit_code": 0,
+        "status": "PASS"
+      },
+      {
+        "command": "npm run test:unit",
+        "exit_code": 0,
+        "status": "PASS"
+      },
+      {
+        "command": "npm run build",
+        "exit_code": 0,
+        "status": "PASS"
+      },
+      {
+        "command": "npm run test:e2e",
+        "exit_code": 0,
+        "status": "PASS"
+      }
+    ],
+    "unit": {
+      "passed": 37,
+      "failed": 0,
+      "skipped": 0
+    },
+    "browser": {
+      "passed": 40,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "duration_ms": 41379.22,
+      "composition": "39 behavioral cases and one ten-state screenshot capture workflow"
+    },
+    "dependency_audit": {
+      "command": "npm audit --json",
+      "exit_code": 0,
+      "known_vulnerabilities": 0
+    },
+    "production": {
+      "fresh_build": true,
+      "port_clear_before_start": true,
+      "new_build_identity_and_process_confirmed": true,
+      "page_http_status": 200,
+      "icon_http_status": 200
+    },
+    "evidence_handling": "Executed in an isolated byte-matched copy. Newly generated raw diagnostics retained privately; selected release screenshots and metadata preserved."
+  },
+  "current_precision_evidence": {
+    "cases": [
+      "UNIT-036",
+      "UNIT-037",
+      "E2E-039"
+    ],
+    "accepted_expense": "90071992547409.90",
+    "edit_save_csv_expected": "90071992547409.90",
+    "maximum_safe_aggregate_cents": "9007199254740991",
+    "maximum_safe_aggregate_display": "$90,071,992,547,409.91",
+    "status": "PASS",
+    "historical_probe": "Discrepant two-line pre-fix probe retained privately in frozen RC1; it is not current passing evidence."
+  },
+  "limits": [
+    "The recorded RC2 checks are local, before migration; hosted CI results are reported for each commit by GitHub Actions.",
+    "This curated public source edition is owner-authorized. No application deployment or application license action is included.",
+    "Windows Chrome verification does not establish Firefox/WebKit, physical-device or Linux CI compatibility.",
+    "Automated axe/keyboard/contrast checks are not full WCAG or human screen-reader certification.",
+    "Browser storage is unencrypted and nontransactional; concurrent writes can race.",
+    "Advisory and pattern screening are bounded checks, not proof of absence of all vulnerabilities or secrets.",
+    "Initial application origin and any supplied starter assets remain factually unconfirmed; no project-specific institutional prohibition established."
+  ],
+  "public_portfolio_edition": {
+    "repository": "https://github.com/Logan-Sneed/Expense-Tracker-Public",
+    "branch": "main",
+    "hosted_workflow": "https://github.com/Logan-Sneed/Expense-Tracker-Public/actions/workflows/verify.yml",
+    "base_release": "1.0.0-rc.2",
+    "application_behavior_or_dependency_changes": false
+  }
+}

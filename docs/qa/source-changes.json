@@ -1,0 +1,228 @@
+{
+  "edition": "public portfolio",
+  "base_release": "1.0.0-rc.2",
+  "base_archive_sha256": "033d21fbd74721cf9d02abd479c66f4ffa9628d34f751aa9614bf0fbf6146fe7",
+  "destination": "https://github.com/Logan-Sneed/Expense-Tracker-Public",
+  "selected_file_count": 54,
+  "additional_files": 0,
+  "original_private_evidence_included": false,
+  "scope": "Authorized presentation, factual status and integrity-record edits only; no application/dependency/test/screenshot/architecture changes.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": ".gitignore",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "status_vs_verified_rc2": "MODIFIED"
+    },
+    {
+      "path": "README.md",
+      "status_vs_verified_rc2": "MODIFIED"
+    },
+    {
+      "path": "app/globals.css",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "app/icon.svg",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "app/layout.tsx",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "app/page.tsx",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "components/ConfirmDialog.tsx",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "components/ExpenseForm.tsx",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "components/ExpenseList.tsx",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "components/SpendingChart.tsx",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "components/SummaryCards.tsx",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/CHANGES.md",
+      "status_vs_verified_rc2": "MODIFIED"
+    },
+    {
+      "path": "docs/GUIDE.md",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/LIMITATIONS.md",
+      "status_vs_verified_rc2": "MODIFIED"
+    },
+    {
+      "path": "docs/REQUIREMENTS.md",
+      "status_vs_verified_rc2": "MODIFIED"
+    },
+    {
+      "path": "docs/SECURITY.md",
+      "status_vs_verified_rc2": "MODIFIED"
+    },
+    {
+      "path": "docs/TEST-PLAN.md",
+      "status_vs_verified_rc2": "MODIFIED"
+    },
+    {
+      "path": "docs/TEST-RESULTS.md",
+      "status_vs_verified_rc2": "MODIFIED"
+    },
+    {
+      "path": "docs/TRACEABILITY.md",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/qa/file-inventory.json",
+      "status_vs_verified_rc2": "MODIFIED"
+    },
+    {
+      "path": "docs/qa/provenance.json",
+      "status_vs_verified_rc2": "MODIFIED"
+    },
+    {
+      "path": "docs/qa/public-test-results.json",
+      "status_vs_verified_rc2": "MODIFIED"
+    },
+    {
+      "path": "docs/qa/source-changes.json",
+      "status_vs_verified_rc2": "MODIFIED"
+    },
+    {
+      "path": "docs/screenshots/01-dashboard-desktop.png",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/screenshots/02-add-expense.png",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/screenshots/03-edit-expense.png",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/screenshots/04-expense-list.png",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/screenshots/05-category-spending.png",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/screenshots/06-search-filtered-results.png",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/screenshots/07-csv-export-workflow.png",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/screenshots/08-dashboard-mobile.png",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/screenshots/09-validation-feedback.png",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/screenshots/10-empty-state.png",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "docs/screenshots/inventory.json",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "fixtures/demo.ts",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "lib/dialog.ts",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "lib/storage.ts",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "lib/utils.ts",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "next.config.ts",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "package-lock.json",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "package.json",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "playwright.config.ts",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "tests/e2e/expense-tracker.spec.ts",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "tests/e2e/screenshots.spec.ts",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "tests/unit/storage.test.ts",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "tests/unit/utils.test.ts",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "tsconfig.json",
+      "status_vs_verified_rc2": "UNCHANGED"
+    },
+    {
+      "path": "types/expense.ts",
+      "status_vs_verified_rc2": "UNCHANGED"
+    }
+  ]
+}
